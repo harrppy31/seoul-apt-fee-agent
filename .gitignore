@@ -1,0 +1,14 @@
+# 접속 정보·비밀번호
+.env
+**/.env
+
+# 데이터·결과물 (K-apt 공개자료 가공본, 용량 큼)
+data/
+outputs/
+fee_analysis/outputs/
+
+# 파이썬·에디터
+__pycache__/
+*.pyc
+.vscode/
+.streamlit/secrets.toml

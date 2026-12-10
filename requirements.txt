@@ -1,0 +1,25 @@
+# 분석·DB 적재 (fee_analysis)
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+matplotlib
+tabulate
+xgboost
+lightgbm
+sqlalchemy>=2.0
+psycopg[binary]>=3.1
+openpyxl
+# 비교 분석 (analysis)
+gower
+kmodes
+# 화면·챗봇·API (api)
+streamlit
+altair
+google-genai
+fastapi
+uvicorn
+pydantic
+# 테스트 (tests)
+pytest
