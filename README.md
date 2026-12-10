@@ -46,19 +46,12 @@ api/                        화면·챗봇·API
   db.py                       DB 연결
 docs/
   data_schema.md              데이터 출처·전처리 기준·DB 스키마·이용 조건
+  ai_usage.md                 외부 코드(라이브러리)·AI 활용 내역
   sample/                     분석용 데이터셋 샘플 20행
-  agent_eval/                 질문 시나리오·답변 규칙, 테스트 결과, 버그 수정 목록
+  agent_eval/                 질문 시나리오·답변 규칙, 1·2차 테스트 결과, 버그 수정 목록
 tests/
   test_edge_cases.py          예외 상황 테스트 (DB 조회 함수, LLM 호출 없음)
 ```
-
-## 팀원별 담당 (보고서 10장 기준)
-
-| 팀원 | 담당 | 주요 폴더·파일 |
-|---|---|---|
-| 권단은 | 데이터 수집·정제, Feature Engineering, 신축 예측, Agent(Tool Calling) | `preprocess/`, `fee_analysis/src/predict.py`, `analysis/newbuild_holdout_4models.py`, `api/agent_gemini.py` |
-| 김주은 | 다중회귀, 질문 시나리오·Agent 평가셋, 웹 화면·시각화 | `fee_analysis/src/regression.py`, `api/dashboard.py`, `docs/agent_eval/` |
-| 김지우 | EDA, 유사단지(Gower·KNN), FastAPI, DB·조회 마트 | `fee_analysis/src/eda.py`, `knn.py`, `load_db.py`, `marts/`, `sql/`, `api/main.py` |
 
 ## 실행
 
